@@ -1,3 +1,4 @@
 { "movies": [
+  "schema.json",
   "test-30-minute.json"
 ] }
