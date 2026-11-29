@@ -1,4 +1,6 @@
-{ "movies": [
-  "schema.json",
-  "test-30-minute.json"
-] }
+{
+  "version": 1,
+  "movies": [
+    "test-30-minute.json"
+  ]
+}
